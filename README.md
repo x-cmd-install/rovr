@@ -14,15 +14,15 @@ x install rovr
 
 ## Code insight
 
-Total: **74,760** lines of code across **187** files in the top 5 languages.
+Total: **74,829** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 39,869 | 37 | 260 | 38 |
-| Python | 26,959 | 882 | 3,799 | 133 |
+| Python | 27,027 | 883 | 3,808 | 134 |
 | Yaml | 3,463 | 0 | 930 | 3 |
 | Json | 2,301 | 0 | 0 | 7 |
-| Toml | 1,237 | 35 | 129 | 6 |
+| Toml | 1,238 | 35 | 129 | 6 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **74,760** lines of code across **187** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-10-01)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **74,760** lines of code across **187** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 173 · **Open PRs**: 3 · **Closed issues**: 141 · **Open issues**: 10 · **Commits**: 1782
+- **Releases**: 55 · **Merged PRs**: 174 · **Open PRs**: 2 · **Closed issues**: 141 · **Open issues**: 10 · **Commits**: 1785
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 3 | 2 | 1 | 4 | 79 |
-| last60d | 2026-09-30 | 2 | 5 | 2 | 3 | 5 | 88 |
-| 90d | 2026-08-31 | 4 | 17 | 2 | 10 | 5 | 195 |
-| last180d | 2026-06-02 | 13 | 51 | 2 | 17 | 5 | 489 |
-| 360d | 2025-12-04 | 31 | 113 | 3 | 66 | 8 | 1056 |
-| last720d | 2024-12-09 | 55 | 173 | 3 | 141 | 10 | 1782 |
+| 30d | 2026-10-31 | 1 | 4 | 1 | 1 | 4 | 82 |
+| last60d | 2026-10-01 | 2 | 6 | 1 | 3 | 5 | 91 |
+| 90d | 2026-09-01 | 4 | 18 | 1 | 10 | 5 | 198 |
+| last180d | 2026-06-03 | 13 | 51 | 1 | 17 | 5 | 492 |
+| 360d | 2025-12-05 | 31 | 113 | 2 | 65 | 8 | 1059 |
+| last720d | 2024-12-10 | 55 | 174 | 2 | 141 | 10 | 1785 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rovr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:34:38Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:55:45Z._
