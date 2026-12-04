@@ -48,12 +48,12 @@ Total: **75,138** lines of code across **188** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 5 | 0 | 1 | 4 | 87 |
-| last60d | 2026-10-03 | 1 | 7 | 0 | 3 | 5 | 96 |
-| 90d | 2026-09-03 | 4 | 15 | 0 | 6 | 5 | 203 |
-| last180d | 2026-06-05 | 13 | 51 | 0 | 17 | 5 | 497 |
-| 360d | 2025-12-07 | 31 | 114 | 1 | 66 | 7 | 1064 |
-| last720d | 2024-12-12 | 55 | 175 | 1 | 142 | 9 | 1790 |
+| 30d | 2026-11-04 | 1 | 5 | 0 | 1 | 4 | 87 |
+| last60d | 2026-10-05 | 1 | 7 | 0 | 2 | 5 | 96 |
+| 90d | 2026-09-05 | 4 | 15 | 0 | 4 | 5 | 203 |
+| last180d | 2026-06-07 | 13 | 51 | 0 | 17 | 5 | 497 |
+| 360d | 2025-12-09 | 31 | 114 | 1 | 66 | 7 | 1064 |
+| last720d | 2024-12-14 | 55 | 175 | 1 | 142 | 9 | 1790 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rovr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:56:48Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:57:05Z._
