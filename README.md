@@ -38,7 +38,7 @@ Total: **75,143** lines of code across **188** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 425 · **Forks**: 30 · **Open issues**: 151 · **Contributors**: 16
+- **Stars**: 424 · **Forks**: 30 · **Open issues**: 151 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **75,143** lines of code across **188** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 5 | 0 | 0 | 0 | 30 |
-| last60d | 2026-10-16 | 1 | 7 | 0 | 2 | 4 | 97 |
-| 90d | 2026-09-16 | 3 | 11 | 0 | 3 | 5 | 149 |
-| last180d | 2026-06-18 | 10 | 51 | 0 | 17 | 5 | 466 |
-| 360d | 2025-12-20 | 29 | 111 | 1 | 63 | 7 | 1032 |
-| last720d | 2024-12-25 | 55 | 175 | 1 | 142 | 9 | 1791 |
+| 30d | 2026-11-16 | 1 | 5 | 0 | 0 | 0 | 30 |
+| last60d | 2026-10-17 | 1 | 7 | 0 | 2 | 4 | 97 |
+| 90d | 2026-09-17 | 2 | 9 | 0 | 3 | 5 | 149 |
+| last180d | 2026-06-19 | 10 | 50 | 0 | 16 | 5 | 466 |
+| 360d | 2025-12-21 | 29 | 110 | 1 | 63 | 7 | 1032 |
+| last720d | 2024-12-26 | 55 | 175 | 1 | 142 | 9 | 1791 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rovr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:31:28Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:14:30Z._
