@@ -14,12 +14,12 @@ x install rovr
 
 ## Code insight
 
-Total: **75,143** lines of code across **188** files in the top 5 languages.
+Total: **75,226** lines of code across **189** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 39,869 | 37 | 260 | 38 |
-| Python | 27,271 | 894 | 3,827 | 134 |
+| Python | 27,354 | 893 | 3,848 | 135 |
 | Yaml | 3,463 | 0 | 930 | 3 |
 | Json | 2,353 | 0 | 0 | 7 |
 | Toml | 1,256 | 35 | 130 | 6 |
@@ -33,7 +33,7 @@ Total: **75,143** lines of code across **188** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-10-01)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-18
 - **Assets in release**: 6
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **75,143** lines of code across **188** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 175 · **Open PRs**: 1 · **Closed issues**: 142 · **Open issues**: 9 · **Commits**: 1791
+- **Releases**: 55 · **Merged PRs**: 175 · **Open PRs**: 1 · **Closed issues**: 142 · **Open issues**: 9 · **Commits**: 1794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 3 | 0 | 0 | 0 | 30 |
-| last60d | 2026-10-19 | 1 | 7 | 0 | 2 | 4 | 97 |
-| 90d | 2026-09-19 | 2 | 9 | 0 | 3 | 5 | 149 |
-| last180d | 2026-06-21 | 9 | 49 | 0 | 16 | 5 | 466 |
-| 360d | 2025-12-23 | 29 | 110 | 1 | 62 | 7 | 1032 |
-| last720d | 2024-12-28 | 55 | 175 | 1 | 142 | 9 | 1791 |
+| 30d | 2026-11-19 | 1 | 3 | 0 | 0 | 0 | 33 |
+| last60d | 2026-10-20 | 1 | 7 | 0 | 2 | 4 | 100 |
+| 90d | 2026-09-20 | 2 | 9 | 0 | 3 | 5 | 152 |
+| last180d | 2026-06-22 | 9 | 49 | 0 | 16 | 5 | 469 |
+| 360d | 2025-12-24 | 29 | 110 | 1 | 62 | 7 | 1035 |
+| last720d | 2024-12-29 | 55 | 175 | 1 | 142 | 9 | 1794 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rovr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:18Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:54Z._
