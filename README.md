@@ -14,12 +14,12 @@ x install rovr
 
 ## Code insight
 
-Total: **74,905** lines of code across **189** files in the top 5 languages.
+Total: **74,910** lines of code across **189** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 39,869 | 37 | 260 | 38 |
-| Python | 27,001 | 882 | 3,845 | 135 |
+| Python | 27,006 | 881 | 3,847 | 135 |
 | Yaml | 3,462 | 0 | 928 | 3 |
 | Json | 2,356 | 0 | 0 | 7 |
 | Toml | 1,260 | 35 | 130 | 6 |
@@ -42,18 +42,18 @@ Total: **74,905** lines of code across **189** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 175 · **Open PRs**: 1 · **Closed issues**: 142 · **Open issues**: 9 · **Commits**: 1813
+- **Releases**: 55 · **Merged PRs**: 175 · **Open PRs**: 1 · **Closed issues**: 142 · **Open issues**: 9 · **Commits**: 1814
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 23 |
-| last60d | 2026-10-30 | 1 | 5 | 0 | 1 | 4 | 110 |
-| 90d | 2026-09-30 | 2 | 7 | 0 | 3 | 5 | 119 |
-| last180d | 2026-07-02 | 9 | 48 | 0 | 16 | 5 | 453 |
-| 360d | 2026-01-03 | 28 | 103 | 1 | 59 | 6 | 999 |
-| last720d | 2025-01-08 | 55 | 175 | 1 | 142 | 9 | 1813 |
+| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 24 |
+| last60d | 2026-10-31 | 1 | 5 | 0 | 1 | 4 | 111 |
+| 90d | 2026-10-01 | 2 | 7 | 0 | 3 | 5 | 120 |
+| last180d | 2026-07-03 | 9 | 48 | 0 | 16 | 5 | 454 |
+| 360d | 2026-01-04 | 28 | 103 | 1 | 59 | 6 | 1000 |
+| last720d | 2025-01-09 | 55 | 175 | 1 | 142 | 9 | 1814 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rovr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:32Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:55:30Z._
